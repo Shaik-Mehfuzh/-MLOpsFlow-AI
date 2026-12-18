@@ -1,0 +1,6 @@
+{
+  "name": "MLOpsFlow AI",
+  "description": "End-to-end MLOps platform for dataset profiling, automated ML training, experiment tracking, model registry, API deployment, and drift monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
